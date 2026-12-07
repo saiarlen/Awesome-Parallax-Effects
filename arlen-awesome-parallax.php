@@ -1,15 +1,17 @@
 <?php
 /*
    Plugin Name: Awesome Parallax Effects
-   Plugin URI: https://www.arlencode.com
-   description: This plugin use to adds parallax animations on any images/videos. The prallax effect is directly applied to image or video tags and their containers.
-   Version: 1.0.0
+   Plugin URI: https://www.saiarlen.com
+   Description: This plugin adds parallax animations on any images or videos. The parallax effect is directly applied to image or video tags and their containers.
+   Version: 1.1.0
+   Requires at least: 5.8
+   Requires PHP: 7.4
    Author: Saiarlen
-   Author URI: http://www.saiarlen.com
+   Author URI: https://www.saiarlen.com
    License: GPL v2 or later
-   License URI:       https://www.gnu.org/licenses/gpl-2.0.html
-   Text Domain:       arlen-awesome-parallax
-   Domain Path:       languages
+   License URI: https://www.gnu.org/licenses/gpl-2.0.html
+   Text Domain: arlen-awesome-parallax
+   Domain Path: languages
    */
    /*
    Awesome Parallax Effects is free software: you can redistribute it and/or modify

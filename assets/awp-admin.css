@@ -1,0 +1,139 @@
+.awp-admin-wrap {
+    max-width: 1120px;
+}
+
+.awp-header {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 16px 0 20px;
+}
+
+.awp-header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.awp-header p {
+    margin: 0;
+    color: #50575e;
+}
+
+.awp-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.awp-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin-bottom: 20px;
+}
+
+.awp-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f1;
+    font-size: 16px;
+}
+
+.awp-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.awp-guide-box {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 12px 14px;
+}
+
+.awp-guide-box h3 {
+    margin: 0 0 6px;
+    font-size: 14px;
+}
+
+.awp-guide-box p {
+    margin: 0;
+    color: #50575e;
+    font-size: 13px;
+}
+
+.awp-demo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+}
+
+.awp-demo-item {
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 12px;
+    background: #fafafa;
+}
+
+.awp-demo-item h3 {
+    margin: 0 0 8px;
+    font-size: 13.5px;
+}
+
+.awp-demo-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.awp-class-table {
+    margin-top: 10px;
+}
+
+.awp-class-table td {
+    vertical-align: middle;
+}
+
+.awp-copy-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.awp-copy-btn {
+    flex-shrink: 0;
+}
+
+.awp-setting-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.awp-setting-row input[type="checkbox"] {
+    margin-top: 3px;
+}
+
+.awp-setting-desc {
+    display: block;
+    color: #646970;
+    font-size: 12.5px;
+    margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+    .awp-grid {
+        grid-template-columns: 1fr;
+    }
+}

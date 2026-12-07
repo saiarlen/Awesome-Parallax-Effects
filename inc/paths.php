@@ -1,8 +1,6 @@
-<?php 
+<?php
+defined('ABSPATH') || exit;
 
-
-define("AWPCSS", "../assets/awp-admin-styles.min.css");
-define("AWPJS", "../assets/awp-effects.min.js");
-define("AWPIMG_PATH", "../assets/images");
-
- ?>
+define('AWP_VERSION', '1.1.0');
+define('AWPJS', '../assets/awp-effects.min.js');
+define('AWPIMG_PATH', '../assets/images');
