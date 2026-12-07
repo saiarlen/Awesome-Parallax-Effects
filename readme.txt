@@ -12,47 +12,51 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Add smooth, lightweight parallax animations to images, videos, and containers via Gutenberg, Elementor, WPBakery, or shortcodes.
 
 == Description ==
-**Awesome Parallax Effects** adds smooth, hardware-accelerated parallax animations to images, videos, and containers using a tiny vanilla JavaScript library (`simpleParallax`)—with zero jQuery dependency.
 
-**Features:**
-* **Gutenberg Block Editor Control:** Select a parallax effect directly from the **Awesome Parallax Effect** sidebar panel on Image, Cover, Video, Media & Text, and Group blocks.
-* **Page Builder & Shortcode Support:** Works seamlessly with Elementor, WPBakery, custom HTML, or the `[awp_parallax effect="awp_effect1_up"]...[/awp_parallax]` shortcode.
-* **Smart & Accessible Frontend:** Only initializes `simpleParallax` when matching elements exist on the page, respects `prefers-reduced-motion`, and includes an optional mobile disable toggle.
-* **13 Ready-to-Use Effects** across subtle (`1.3x`), strong (`1.6x`), and overflow styles.
+**Awesome Parallax Effects** brings smooth, hardware-accelerated parallax scrolling animations to any image, video, or container on your WordPress site—powered by vanilla JavaScript (`simpleParallax`) with **zero jQuery dependency**.
 
-**Open `AWP Effects` in WordPress Admin for one-click class copying, live demos, and settings.**
+Whether you design pages with the **WordPress Block Editor (Gutenberg)**, **Elementor**, **WPBakery**, or custom theme templates, you can apply subtle or dramatic parallax motion in seconds.
 
+### Key Features
+
+* **Gutenberg Block Editor Integration:** Select a parallax effect directly from the **Awesome Parallax Effect** panel in the right sidebar for Image, Cover, Video, Media & Text, and Group blocks—no manual CSS typing required.
+* **13 Ready-to-Use Parallax Styles:** Choose from subtle (`1.3x`), strong (`1.6x`), multi-directional (`up`, `down`, `left`, `right`, diagonals), and overflow effects.
+* **Shortcode Support:** Wrap any content with `[awp_parallax effect="awp_effect1_up" scale="1.4" delay="0.2"]...[/awp_parallax]` with optional custom scale and transition delay.
+* **Page Builder Friendly:** Works with Elementor, WPBakery, Divi, or custom HTML—just paste any `awp_effect*` class (with one-click copy in **AWP Effects**).
+* **Performance & Accessibility Built In:** Only initializes when parallax elements exist on the page, automatically respects `prefers-reduced-motion: reduce`, and includes an optional toggle to disable parallax on mobile screens.
+
+### Available Effect Classes
+
+* **Effect 1 (Subtle 1.3x):** `awp_effect1_up`, `awp_effect1_right`, `awp_effect1_down`, `awp_effect1_left`, `awp_effect1_up_left`, `awp_effect1_up_right`, `awp_effect1_down_left`, `awp_effect1_left_right`
+* **Effect 2 (Strong 1.6x):** `awp_effect2_up`, `awp_effect2_right`, `awp_effect2_down`, `awp_effect2_left`
+* **Effect 3 (Overflow):** `awp_effect3`
 
 == Installation ==
-Automatic Plugin Installation 
 
-Navigate to Plugins > Add New.
-Use the search form in the top-right to search by keyword, author or tag.
-On the search results that appear, click a plugin’s title to read more about it. This page may contain installation notes, plugin documentation or other useful information.
-Click the Install Now button to install the plugin.
-Click Activate to activate the plugin.
-Top ↑
+= Automatic Installation =
+1. Go to **Plugins → Add New** in your WordPress Admin.
+2. Search for **Awesome Parallax Effects**.
+3. Click **Install Now** and then **Activate**.
 
-Manual Upload via WordPress Admin 
-
-Navigate to Plugins > Add New.
-Click the Upload Plugin button at the top of the screen.
-Select the zip file from your local filesystem.
-Click the Install Now button.
-When the installation is complete, you’ll see “Plugin installed successfully.” Click the Activate Plugin button at the bottom of the page.
-
+= Manual Installation =
+1. Upload `Awesome-Parallax-Effects` to `/wp-content/plugins/` (or upload the `.zip` via **Plugins → Add New → Upload Plugin**).
+2. Activate the plugin through the **Plugins** menu.
+3. Select a parallax effect in the Gutenberg Block Inspector or open **AWP Effects** in WordPress Admin for class names, live demos, and settings.
 
 == Frequently Asked Questions ==
+
 = Can I use this plugin with Gutenberg, Elementor, or WPBakery? =
-Yes! In Gutenberg, select any Image, Cover, Video, Media & Text, or Group block and use the Awesome Parallax Effect panel in the right sidebar. For Elementor, WPBakery, or custom HTML, add any `awp_effect*` class or use the `[awp_parallax]` shortcode.
+Yes! In Gutenberg, select any Image, Cover, Video, Media & Text, or Group block and use the **Awesome Parallax Effect** panel in the right sidebar. For Elementor, WPBakery, or custom HTML, add any `awp_effect*` class or use the `[awp_parallax]` shortcode.
 
 = Does it work without jQuery? =
-Yes, it runs on vanilla JavaScript (`simpleParallax`) and only initializes when parallax elements exist on the page.
+Yes. It runs on pure vanilla JavaScript (`simpleParallax`) and only initializes on pages where parallax elements are present.
+
+= Can I disable parallax on mobile or for reduced-motion users? =
+Yes! Open **AWP Effects** in your WordPress Admin to toggle `prefers-reduced-motion` support (enabled by default) and mobile disabling.
 
 == Screenshots ==
 1. AWP Effects admin page with one-click class copy, live demos, and settings
 2. Gutenberg Block Editor sidebar with the Awesome Parallax Effect selector
-
 
 == Changelog ==
 = 1.1.0 =
